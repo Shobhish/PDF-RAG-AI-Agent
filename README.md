@@ -4,7 +4,13 @@ An end-to-end Retrieval-Augmented Generation (RAG) AI assistant built with **n8n
 
 ---
 
-## 🎥 Video Walkthrough & Why This Project Is Self-Hosted
+## 
+
+https://github.com/user-attachments/assets/f737631e-ef00-430a-86b9-e87684a2faaa
+
+
+
+🎥 Video Walkthrough & Why This Project Is Self-Hosted
 
 <!-- Drag and drop your .mp4 screen recording directly below this line on GitHub -->
 
